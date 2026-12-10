@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Fishing license prices in every US state, 2027"
+authors:
+  - family-names: Perry
+    given-names: Michael A.
+    website: "https://michaelperry.org"
+url: "https://michaelperry.org/fishing_licenses.html"
+repository-code: "https://github.com/MichaelAPerry/fishing-license-prices"
+license: CC-BY-4.0
+date-released: 2026-12-09
+keywords:
+  - fishing license
+  - fishing license cost by state
+  - nonresident fishing license
+  - open data
