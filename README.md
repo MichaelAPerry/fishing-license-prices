@@ -3,7 +3,7 @@
 How much an adult fishing license costs in all 50 states: resident and nonresident, freshwater and saltwater, plus
 the short-term license a visitor would buy for a trip, required stamps, and a link to each state's licensing page.
 
-I keep this table on my site at **[michaelperry.org/fishing_licenses.html](https://michaelperry.org/fishing_licenses.html)**,
+I keep this table on my site at **[catchandcook.org/fishing-license-prices](https://catchandcook.org/fishing-license-prices/)**,
 where you can pick a state and see the answer. This repo is the same data as plain files, free to reuse.
 
 - [`data/fishing-license-prices-2027.csv`](data/fishing-license-prices-2027.csv)
@@ -53,6 +53,6 @@ date; use the 2027 files.
 
 ## License and credit
 
-[CC BY 4.0](LICENSE). Use it for anything; just credit **Michael A. Perry, michaelperry.org** and link back to
-[the table](https://michaelperry.org/fishing_licenses.html). If you spot a price that's changed, open an issue with
+[CC BY 4.0](LICENSE). Use it for anything; just credit **Michael A. Perry, catchandcook.org** and link back to
+[the table](https://catchandcook.org/fishing-license-prices/). If you spot a price that's changed, open an issue with
 the state's source link.

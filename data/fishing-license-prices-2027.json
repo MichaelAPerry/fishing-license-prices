@@ -3,7 +3,7 @@
   "description": "Adult recreational fishing license prices in US dollars for all 50 US states.",
   "last_checked": "2026-12-09",
   "license": "CC BY 4.0",
-  "source": "https://michaelperry.org/fishing_licenses.html",
+  "source": "https://catchandcook.org/fishing-license-prices/",
   "rows": [
     {
       "state": "Alabama",
@@ -286,7 +286,7 @@
       "coastal": true,
       "combo_license": true,
       "free_saltwater": true,
-      "notes": "Saltwater requires free SW Recreational Fishing Registry. 15-day NR $66 upgradeable. Lead jig ban 9/1/2026.",
+      "notes": "Annual saltwater registration is $1 online unless exempt; a current Maine freshwater license (not a lifetime license) is one exemption. 15-day NR $66 upgradeable. Lead jig ban 9/1/2026.",
       "official_url": "https://www.maine.gov/ifw/",
       "last_checked": "2026-12-09"
     },
